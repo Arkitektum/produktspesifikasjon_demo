@@ -24,7 +24,7 @@ Egenskaper
     </tr>
     <tr>
       <td>lokalid</td>
-      <td>lokalid<br />OGC-rolle: id</td>
+      <td>Lokal identifikator for objektet, tildelt av dataleverandør/dataforvalter, og unik innenfor datasettet<br />OGC-rolle: id</td>
       <td>string</td>
       <td>0..1</td>
     </tr>
@@ -159,7 +159,7 @@ Egenskaper
     </tr>
     <tr>
       <td>lokalid</td>
-      <td>OGC-rolle: id</td>
+      <td>Lokal identifikator for objektet, tildelt av dataleverandør/dataforvalter, og unik innenfor datasettet<br />OGC-rolle: id</td>
       <td>integer</td>
       <td>0..1</td>
     </tr>
@@ -192,7 +192,7 @@ Egenskaper
     </tr>
     <tr>
       <td>lokalid</td>
-      <td>lokalid<br />OGC-rolle: id</td>
+      <td>Lokal identifikator for objektet, tildelt av dataleverandør/dataforvalter, og unik innenfor datasettet<br />OGC-rolle: id</td>
       <td>string</td>
       <td>0..1</td>
     </tr>
@@ -327,7 +327,7 @@ Egenskaper
     </tr>
     <tr>
       <td>lokalid</td>
-      <td>lokalid<br />OGC-rolle: id</td>
+      <td>Lokal identifikator for objektet, tildelt av dataleverandør/dataforvalter, og unik innenfor datasettet<br />OGC-rolle: id</td>
       <td>string</td>
       <td>0..1</td>
     </tr>
@@ -408,7 +408,7 @@ Egenskaper
     </tr>
     <tr>
       <td>lokalid</td>
-      <td>lokalid<br />OGC-rolle: id</td>
+      <td>Lokal identifikator for objektet, tildelt av dataleverandør/dataforvalter, og unik innenfor datasettet<br />OGC-rolle: id</td>
       <td>string</td>
       <td>0..1</td>
     </tr>
@@ -534,32 +534,32 @@ Koder
   <tbody>
     <tr>
       <td>dårlig</td>
-      <td></td>
+      <td>Dårlig</td>
       <td></td>
     </tr>
     <tr>
       <td>god</td>
-      <td></td>
+      <td>God</td>
       <td></td>
     </tr>
     <tr>
       <td>megetGod</td>
-      <td></td>
+      <td>Meget god</td>
       <td></td>
     </tr>
     <tr>
       <td>noeDårlig</td>
-      <td></td>
+      <td>Noe dårlig</td>
       <td></td>
     </tr>
     <tr>
       <td>noksåGod</td>
-      <td></td>
+      <td>Nokså god</td>
       <td></td>
     </tr>
     <tr>
       <td>særdelesGod</td>
-      <td></td>
+      <td>Særdeles god</td>
       <td></td>
     </tr>
   </tbody>
@@ -580,97 +580,97 @@ Koder
   <tbody>
     <tr>
       <td></td>
-      <td></td>
+      <td>Ikke spesifisert</td>
       <td>0</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Sikker påvisning/observasjon</td>
       <td>1</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Avgrensning ikke basert på geologi</td>
       <td>10</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Avgrensning basert på geofysiske data/metoder verifisert ved prøvetaking</td>
       <td>11</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Avgrensning basert på tolkning av tilgjengelige geologiske/geofysiske data av varierende oppløsning, litteratur og kart</td>
       <td>12</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Avgrensning basert på geologisk observasjon i felt, prøvetaking og analyser</td>
       <td>13</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Tolket avgrensning basert på tilgjengelig geologisk kartlegging</td>
       <td>14</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Usikker påvisning/observasjon</td>
       <td>2</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Avgrensning basert på prøvetaking</td>
       <td>21</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Avgrensning basert på seismikk</td>
       <td>22</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Avgrensning basert på detaljerte dybdedata</td>
       <td>23</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Avgrensning basert på backscatter data/sidescan sonar</td>
       <td>24</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Avgrensning basert på prøvetaking og akustiske data/metoder</td>
       <td>25</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Avgrensning basert på akustiske data/metoder</td>
       <td>26</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Avgrensning basert på flere metoder/datatyper</td>
       <td>27</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Avgrensning basert på undervannsfoto og/eller -video</td>
       <td>28</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Avgrensning basert på akustiske data/metoder verifisert ved prøvetaking, foto o.l.</td>
       <td>29</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Konstruert avgrensning</td>
       <td>3</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Avgrensning basert på tolkning av tilgjengelige batymetriske data, litteratur og kart</td>
       <td>30</td>
     </tr>
     <tr>
@@ -685,32 +685,32 @@ Koder
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Geofysisk tolket grense</td>
       <td>4</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Dårlig synlig avgrensning i terrenget</td>
       <td>5</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Overgangsmessig grense</td>
       <td>6</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Tolket avgrensning/registrering</td>
       <td>7</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Flyfototolket objekt eller delobjekt</td>
       <td>8</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Observasjon med usikker geografisk beliggenhet</td>
       <td>9</td>
     </tr>
   </tbody>
@@ -731,102 +731,102 @@ Koder
   <tbody>
     <tr>
       <td></td>
-      <td></td>
+      <td>Terrengmålt</td>
       <td>10</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Totalstasjon</td>
       <td>11</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Teodolitt med elektronisk avstandsmåler</td>
       <td>12</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Teodolitt med målebånd</td>
       <td>13</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Ortogonalmetoden</td>
       <td>14</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Utmål</td>
       <td>15</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Tatt fra plan</td>
       <td>18</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Annet</td>
       <td>19</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Stereoinstrument</td>
       <td>20</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Aerotriangulert</td>
       <td>21</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Analytisk plotter</td>
       <td>22</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Autograf - vanlig registrering</td>
       <td>23</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Digitalt stereoinstrument</td>
       <td>24</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Scannet fra kart</td>
       <td>30</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Scannet fra blyantoriginal</td>
       <td>31</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Scannet fra rissefolie</td>
       <td>32</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Scannet fra transparent folie - god kvalitet</td>
       <td>33</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Scannet fra transparent folie - mindre god kvalitet</td>
       <td>34</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Scannet fra papirkopi</td>
       <td>35</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Flybåren laserscanner</td>
       <td>36</td>
     </tr>
     <tr>
@@ -841,42 +841,42 @@ Koder
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Digitalisert på dig.bord fra ortofoto/flybilde</td>
       <td>40</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Digitalisert fra ortofoto - film</td>
       <td>41</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Digitalisert fra ortofoto - fotokopi</td>
       <td>42</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Digitalisert fra flybilde - monodigitalisert fra film</td>
       <td>43</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Digitalisert fra flybilde - monodigitalisert fra fotokopi</td>
       <td>44</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Digitalisert fra ortofoto</td>
       <td>45</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Digitalisert på skjerm fra satellittbilde</td>
       <td>46</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Digitalisert på skjerm fra andre digitale rasterdata</td>
       <td>47</td>
     </tr>
     <tr>
@@ -891,112 +891,112 @@ Koder
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Digitalisert på dig.bord fra strek-kart</td>
       <td>50</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Digitalisert på dig.bord fra blyantoriginal</td>
       <td>51</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Digitalisert på dig.bord fra rissefolie</td>
       <td>52</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Digitalisert på dig.bord fra transparent film - god kvalitet</td>
       <td>53</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Digitalisert på dig.bord fra transparent film - mindre god kvalitet</td>
       <td>54</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Digitalisert på dig.bord fra papirkopi</td>
       <td>55</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Digitalisert på skjerm fra scannet samkopi (Raster)</td>
       <td>56</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Genererte data (interpolasjon)</td>
       <td>60</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Generert i terrengmodell</td>
       <td>61</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Vektet middel</td>
       <td>62</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Generert sirkelgeometri</td>
       <td>63</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Generalisert</td>
       <td>64</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Generert sentralpunkt</td>
       <td>65</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Sammenknytningspunkt/randpunkt</td>
       <td>66</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Koordinater hentet fra GAB</td>
       <td>67</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Koordinater hentet fra JREG</td>
       <td>68</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Beregnet</td>
       <td>69</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Spesielle metoder</td>
       <td>70</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Målt med stikkstang</td>
       <td>71</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Målt med waterstang</td>
       <td>72</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Målt med målehjul</td>
       <td>73</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Målt med stigningsmåler</td>
       <td>74</td>
     </tr>
     <tr>
@@ -1006,72 +1006,72 @@ Koder
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Fastsatt ved dom eller kongelig resolusjon</td>
       <td>78</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Annen spesiell metode (spesifiseres i filhode)</td>
       <td>79</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Frihåndstegning</td>
       <td>80</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Digitalisert fra krokering på kart</td>
       <td>81</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Direkte innlagt på skjerm</td>
       <td>82</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Treghetsstedfesting</td>
       <td>90</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>GPS Kodemåling, relative målinger</td>
       <td>91</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>GPS Kodemåling, enkeltmålinger</td>
       <td>92</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>GPS Fasemåling, statisk måling</td>
       <td>93</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>GPS Fasemåling, andre metoder (utenom RTK)</td>
       <td>94</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Kombinasjon av GPS/Treghet</td>
       <td>95</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>GPS Fasemåling RTK (Realtids kinematisk måling)</td>
       <td>96</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>GPS Fasemåling, float-løsning</td>
       <td>97</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Ukjent målemetode</td>
       <td>99</td>
     </tr>
   </tbody>
@@ -1092,62 +1092,62 @@ Koder
   <tbody>
     <tr>
       <td>B</td>
-      <td></td>
+      <td>I bygning/bygningsmessig anlegg</td>
       <td></td>
     </tr>
     <tr>
       <td>D</td>
-      <td></td>
+      <td>Tidvis under vann</td>
       <td></td>
     </tr>
     <tr>
       <td>I</td>
-      <td></td>
+      <td>På isbre</td>
       <td></td>
     </tr>
     <tr>
       <td>J</td>
-      <td></td>
+      <td>Under isbre</td>
       <td></td>
     </tr>
     <tr>
       <td>L</td>
-      <td></td>
+      <td>I luft</td>
       <td></td>
     </tr>
     <tr>
       <td>O</td>
-      <td></td>
+      <td>På vannoverflaten</td>
       <td></td>
     </tr>
     <tr>
       <td>S</td>
-      <td></td>
+      <td>På sjøbunnen</td>
       <td></td>
     </tr>
     <tr>
       <td>T</td>
-      <td></td>
+      <td>På terrenget/på bakkenivå</td>
       <td></td>
     </tr>
     <tr>
       <td>U</td>
-      <td></td>
+      <td>Under terrenget</td>
       <td></td>
     </tr>
     <tr>
       <td>V</td>
-      <td></td>
+      <td>Alltid i vann</td>
       <td></td>
     </tr>
     <tr>
       <td>W</td>
-      <td></td>
+      <td>Under sjøbunnen</td>
       <td></td>
     </tr>
     <tr>
       <td>X</td>
-      <td></td>
+      <td>Ukjent</td>
       <td></td>
     </tr>
   </tbody>
@@ -1168,497 +1168,497 @@ Koder
   <tbody>
     <tr>
       <td></td>
-      <td></td>
+      <td>Løsmasser/berggrunn under vann, uspesifisert</td>
       <td>1</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Morenemateriale, uspesifisert</td>
       <td>10</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Tynt dekke av organisk materiale over berggrunn</td>
       <td>100</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Usammenhengende eller tynt løsmassedekke over berggrunnen, flere løsmassetyper, uspesifisert</td>
       <td>101</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Sammenhengende løsmassedekke av flere jordarter</td>
       <td>102</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Morenemateriale, sammenhengende dekke, stedvis med stor mektighet</td>
       <td>11</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Bart fjell/fjell med tynt torvdekke, uspesifisert</td>
       <td>110</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Morenemateriale, usammenhengende eller tynt dekke over berggrunnen</td>
       <td>12</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Fyllmasse (antropogent materiale)</td>
       <td>120</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Steintipp</td>
       <td>121</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Menneskepåvirket materiale, ikke nærmere spesifisert</td>
       <td>122</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Moreneleire</td>
       <td>13</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Bart fjell</td>
       <td>130</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Avsmeltningsmorene (Ablasjonsmorene)</td>
       <td>14</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Bart fjell/fjell med usammenhengende eller tynt løsmassedekke</td>
       <td>140</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Randmorene/randmorenesone</td>
       <td>15</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Harde sedimenter eller sedimentære bergarter (maringeologi)</td>
       <td>150</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Drumlin</td>
       <td>16</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Rogenmorene</td>
       <td>17</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Breelvavsetning (Glasifluvial avsetning)</td>
       <td>20</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Marin suspensjonsavsetning (maringeologi)</td>
       <td>200</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Marin bunnstrømavsetning (maringeologi)</td>
       <td>201</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Glasimarin avsetning (maringeologi)</td>
       <td>202</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Iskontaktavsetning (maringeologi)</td>
       <td>203</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Utvaskingslag (maringeologi)</td>
       <td>204</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Glasifluvial deltaavsetning (maringeologi)</td>
       <td>205</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Fluvial deltaavsetning (maringeologi)</td>
       <td>206</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Tidevannsavsetning (maringeologi)</td>
       <td>207</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Estuarin avsetning (maringeologi)</td>
       <td>208</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Levé avsetning (maringeologi)</td>
       <td>209</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Breelv- og elveavsetning</td>
       <td>21</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Grunnmarin avsetning (maringeologi)</td>
       <td>210</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Konturittavsetning (maringeologi)</td>
       <td>211</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Turbidittavsetning (maringeologi)</td>
       <td>212</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Debrisstrømavsetning (maringeologi)</td>
       <td>213</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Undersjøisk vifteavsetning (maringeologi)</td>
       <td>214</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Kanalsavsetning (maringeologi)</td>
       <td>215</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Dypmarin avsetning (maringeologi)</td>
       <td>216</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Bioklastisk avsetning (maringeologi)</td>
       <td>217</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Vulkanosedimentær avsetning (maringeologi)</td>
       <td>218</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Lagdelte sedimenter (&gt;1 m) over debrisstrøm (maringeologi)</td>
       <td>219</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Ryggformet breelvavsetning (Esker)</td>
       <td>22</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Karbonatskorpe (maringeologi)</td>
       <td>220</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Haugformet breelvavsetning (Kame)</td>
       <td>23</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Morene med tynt dekke av glasimarine sedimenter (maringeologi)</td>
       <td>230</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Morene med tynt dekke av finkornige sedimenter (maringeologi)</td>
       <td>231</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Skredmateriale, dekket av yngre sedimenter (maringeologi)</td>
       <td>240</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Skredmateriale, delvis dekket av yngre sedimenter (maringeologi)</td>
       <td>241</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Skredmateriale og hemipelagiske avsetninger (maringeologi)</td>
       <td>242</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Uspesifisert marin avsetning (maringeologi)</td>
       <td>250</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Bresjø- eller brekammeravsetning (Glasilakustrin avsetning)</td>
       <td>30</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Jord- og flomskredavsetning</td>
       <td>301</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Jord- og flomskredavsetning, usammenhengende eller tynt dekke</td>
       <td>302</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Leirskredavsetning, stedvis med stor mektighet</td>
       <td>303</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Leirskredavsetning, usammenhengende eller tynt dekke over berggrunnen</td>
       <td>304</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Fjellskredavsetning, stedvis med stor mektighet</td>
       <td>305</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Fjellskredavsetning, usammenhengende eller tynt dekke</td>
       <td>306</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Steinsprangavsetning, stedvis med stor mektighet</td>
       <td>307</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Steinsprangavsetning, usammenhengende eller tynt dekke</td>
       <td>308</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Snøskredavsetning, stedvis med stor mektighet</td>
       <td>309</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Breelv- og bresjø-/brekammeravsetning (Glasifluvial og glasilakustrin avsetning)</td>
       <td>31</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Snøskredavsetning, usammenhengende eller tynt dekke</td>
       <td>310</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Steinskredavsetning, stedvis med stor mektighet</td>
       <td>311</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Steinskredavsetning, usammenhengende eller tynt dekke</td>
       <td>312</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Snø- og jordskredavsetning, stedvis med stor mektighet</td>
       <td>313</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Snø- og jordskredavsetning, usammenhengende eller tynt dekke</td>
       <td>314</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Jordskred- og steinsprangavsetning, stedvis med stor mektighet</td>
       <td>315</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Jordskred- og steinsprangavsetning, usammenhengende eller tynt dekke</td>
       <td>316</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Snø- og steinsprangavsetning, stedvis med stor mektighet</td>
       <td>317</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Snø- og steinsprangavsetning, usammenhengende eller tynt dekke</td>
       <td>318</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Sigejord med høyt organisk innhold</td>
       <td>320</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Steinrikt, sigende skråningsmateriale</td>
       <td>321</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Innsjøavsetning (Lakustrin avsetning)</td>
       <td>35</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Bresjø-/brekammer- og innsjøavsetning (Glasilakustrin og lakustrin avsetning)</td>
       <td>36</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Strandavsetning innsjø og/eller bresjø</td>
       <td>37</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Hav- og fjordavsetning, uspesifisert</td>
       <td>40</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Hav- og fjordavsetning, sammenhengende dekke, stedvis med stor mektighet</td>
       <td>41</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Marin strandavsetning, sammenhengende dekke</td>
       <td>42</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Hav-, fjord- og strandavsetning, usammenhengende eller tynt dekke over berggrunnen</td>
       <td>43</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Skjellsand (maringeologi)</td>
       <td>44</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Marin gytje</td>
       <td>45</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Elve- og bekkeavsetning (Fluvial avsetning)</td>
       <td>50</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Elveavsetning, sammenhengende dekke</td>
       <td>51</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Elve- og bekkeavsetning, usammenhengende eller tynt dekke</td>
       <td>52</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Flomavsetning fra bresjøtapping, uspesifisert</td>
       <td>53</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Flomavsetning fra bresjøtapping, sammenhengende</td>
       <td>54</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Flomavsetning fra bresjøtapping, usammenhengende eller tynt dekke over berggrunnen</td>
       <td>55</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Flomavsetning</td>
       <td>56</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Flomavsetning, usammenhengende eller tynt dekke</td>
       <td>57</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Vindavsetning (Eolisk avsetning)</td>
       <td>60</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Forvitringsmateriale, ikke inndelt etter mektighet</td>
       <td>70</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Forvitringsmateriale</td>
       <td>71</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Forvitringsmateriale, usammenhengende eller tynt dekke over berggrunnen</td>
       <td>72</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Forvitringsmateriale, stein- og blokkrikt (blokkhav)</td>
       <td>73</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Skredmateriale, ikke inndelt etter mektighet</td>
       <td>80</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Skredmateriale, sammenhengende dekke</td>
       <td>81</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Skredmateriale, usammenhengende eller tynt dekke</td>
       <td>82</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Steinbreavsetning</td>
       <td>88</td>
     </tr>
     <tr>
       <td></td>
-      <td></td>
+      <td>Torv og myr</td>
       <td>90</td>
     </tr>
   </tbody>
