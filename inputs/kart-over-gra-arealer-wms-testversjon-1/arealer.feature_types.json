@@ -10,6 +10,237 @@
         "cardinality": "0..1",
         "description": ""
       }
-    ]
+    ],
+    "relationships": {
+      "inheritance": [
+        "SOSIObjekt"
+      ]
+    }
+  },
+  {
+    "name": "SOSIObjekt",
+    "description": "abstrakt objekt som bærer en rekke egenskaper som er fagområde-uavhengige og kan benyttes for alle objekttyper Merknad: Spesielt i produktspesifikasjonsarbeid vil en velge egenskaper og av grensningslinjer fra denne klassen.",
+    "abstract": true,
+    "attributes": [
+      {
+        "name": "datauttaksdato",
+        "type": "DateTime",
+        "cardinality": "0..1",
+        "description": "dato for uttak fra en database Merknad: Skiller seg fra Kopidato ved at en ikke skiller på om det er uttak fra en originaldatabase eller en kopidatabase."
+      },
+      {
+        "name": "førsteDatafangstdato",
+        "type": "DateTime",
+        "cardinality": "0..1",
+        "description": "dato når data ble registrert/observert/målt første gang, som utgangspunkt for første digitalisering Merknad: førsteDatafangstdato brukes hvis det er av interesse å forvalte informasjon om når en ble klar over objektet. Dette kan for eksempel gjelde datoen for første flybilde som var utgangspunkt for registrering i en database."
+      },
+      {
+        "name": "førsteDigitaliseringsdato",
+        "type": "DateTime",
+        "cardinality": "0..1",
+        "description": "dato når en representasjon av objektet i digital form første gang ble etablert Merknad: førsteDigitaliseringsdato kan skille seg fra førsteDatafangstdato ved at den første datafangsten skjedde analogt og gjort om til digital form senere i en produksjonsprosess. Eventuelt at innlegging i databasen skjedde på et senere tidspunkt enn registreringen /observasjonen / målingen av objektet."
+      },
+      {
+        "name": "identifikasjon",
+        "type": "Identifikasjon",
+        "cardinality": "0..1",
+        "description": "unik identifikasjon av et objekt Merknad: Bør bruke UUID. se http://en.wikipedia.org/wiki/UUID De som ikke benytter UUID må selv sørge for at denne er globalt unik.",
+        "attributes": [
+          {
+            "name": "lokalId",
+            "type": "CharacterString",
+            "cardinality": "1",
+            "description": "lokal identifikator av et objekt Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet. For FKB-data benyttes UUID som lokalId."
+          },
+          {
+            "name": "navnerom",
+            "type": "CharacterString",
+            "cardinality": "1",
+            "description": "navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI Eksempel: http://data.geonorge.no/SentraltStedsnavnsregister/1.0 Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no"
+          }
+        ],
+        "typeDescription": "Unik identifikasjon av et objekt i et datasett, forvaltet av den ansvarlige produsent/forvalter, og kan benyttes av eksterne applikasjoner som stabil referanse til objektet. Merknad 1: Denne objektidentifikasjonen må ikke forveksles med en tematisk objektidentifikasjon, slik som f.eks bygningsnummer. Merknad 2: Denne unike identifikatoren vil ikke endres i løpet av objektets levetid, og ikke gjenbrukes i andre objekt.",
+        "standardType": "Identifikasjon"
+      },
+      {
+        "name": "informasjon",
+        "type": "CharacterString",
+        "cardinality": "0..*",
+        "description": "generell opplysning Merknad: mulighet til å legge inn utfyllende informasjon om objektet"
+      },
+      {
+        "name": "kopidata",
+        "type": "Kopidata",
+        "cardinality": "0..1",
+        "description": "angivelse av at objektet er hentet fra et kopidatasett og ikke fra originaldatasettet Merknad: Inneholder informasjon om når kopidatasettet ble kopiert fra originaldatasettet og hvem som er originaldataansvarlig",
+        "attributes": [
+          {
+            "name": "kopidato",
+            "type": "DateTime",
+            "cardinality": "1",
+            "description": "dato når objektet ble kopiert fra originaldatasettet Merknad: Er en del av egenskapen Kopidata. Brukes i de tilfeller hvor en kopidatabase brukes til distribusjon. Å kopiere et datasett til en kopidatabase skal ikke føre til at Oppdateringsdato blir endret. Eventuell redigering av data i et kopidatasett medfører ny Oppdateringsdato, Datafangstdato og/eller Verifiseringsdato."
+          },
+          {
+            "name": "områdeId",
+            "type": "Integer",
+            "cardinality": "1",
+            "description": "identifikasjon av område som dataene dekker Merknad: Kan angis med kommunenummer eller fylkesnummer. Disse bør spesifiseres nærmere."
+          },
+          {
+            "name": "originalDatavert",
+            "type": "CharacterString",
+            "cardinality": "1",
+            "description": "ansvarlig etat for forvaltning av data"
+          }
+        ],
+        "typeDescription": "angivelse av at objektet er hentet fra en kopi av originaldata Merknad: Kan benyttes dersom man gjør et uttak av en database som ikke inneholder originaldataene.",
+        "standardType": "Kopidata"
+      },
+      {
+        "name": "kvalitet",
+        "type": "Posisjonskvalitet",
+        "cardinality": "0..1",
+        "description": "beskrivelse av kvaliteten på stedfestingen Merknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.",
+        "attributes": [
+          {
+            "name": "datafangstmetode",
+            "type": "Datafangstmetode",
+            "cardinality": "1",
+            "description": "metode for datafangst. Egenskapen beskriver datafangstmetode for grunnrisskoordinater (x,y), eller for både grunnriss og høyde (x,y,z) dersom det ikke er oppgitt noen verdi for datafangstmetodeHøyde.",
+            "valueDomain": {
+              "kind": "codelist",
+              "definition": "Metode for datafangst. Datafangstmetoden beskriver hvordan selve vektordataene er posisjonert fra et datagrunnlag (observasjoner med landmålingsutstyr, fotogrammetrisk stereomodell, digital terrengmodell etc.) og ikke prosessen med å innhente det bakenforliggende datagrunnlaget.",
+              "asDictionary": "true",
+              "codeList": "https://register.geonorge.no/sosi-kodelister/fkb/generell/5.0/datafangstmetode",
+              "listedValues": []
+            }
+          }
+        ],
+        "typeDescription": "beskrivelse av kvaliteten på stedfestingen. Merknad: Posisjonskvalitet er ikke konform med kvalitetsmodellen i ISO slik den er defineret i ISO19157:2013, men er en videreføring av tildligere brukte kvalitetsegenskaper i SOSI. FKB 5.0 innfører en egen variant av datatypen Posisjonskvalitet der kodeliste målemetode er byttet ut med den mer generelle kodelista Datafangstmetode.",
+        "standardType": "Posisjonskvalitet"
+      },
+      {
+        "name": "nøyaktighetsklasse",
+        "type": "Nøyaktighetsklasse",
+        "cardinality": "0..1",
+        "description": "grov klassifisering av nøyaktigheten til et punkts/steds plassering i forhold til noe som forutsettes kjent",
+        "valueDomain": {
+          "kind": "codelist",
+          "definition": "grov klassifisering av nøyaktigheten til et punkts/steds plassering i forhold til noe som forutsettes kjent Merknad: Bør spesifiseres nærmere i de tilfeller denne er angitt, dvs produktspesifikasjon",
+          "asDictionary": "false",
+          "listedValues": [
+            {
+              "value": "God"
+            },
+            {
+              "value": "Meget god"
+            },
+            {
+              "value": "Mindre god"
+            },
+            {
+              "value": "Særs god"
+            }
+          ]
+        },
+        "standardType": "Nøyaktighetsklasse"
+      },
+      {
+        "name": "oppdateringsdato",
+        "type": "DateTime",
+        "cardinality": "0..1",
+        "description": "dato for siste endring på objektetdataene Merknad: Oppdateringsdato kan være forskjellig fra Datafangsdato ved at data som er registrert kan bufres en kortere eller lengre periode før disse legges inn i datasystemet (databasen)."
+      },
+      {
+        "name": "opphav",
+        "type": "CharacterString",
+        "cardinality": "0..1",
+        "description": "referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde Merknad: Kan også beskrive navn på person og årsak til oppdatering"
+      },
+      {
+        "name": "prosesshistorie",
+        "type": "CharacterString",
+        "cardinality": "0..*",
+        "description": "beskrivelse av de prosesser som dataene er gått gjennom som kan ha betydning for kvaliteten og bruken av dataene Merknad: Prosesshistorie vil kunne inneholde informasjon om transformasjoner. Hva slags informasjon som angis er ofte gitt i andre standarder, f.eks kvalitet og kvalitetsikring."
+      },
+      {
+        "name": "registreringsversjon",
+        "type": "Registreringsversjon",
+        "cardinality": "0..1",
+        "description": "angivelse av hvilken produktspesifikasjon som er utgangspunkt for dataene",
+        "valueDomain": {
+          "kind": "codelist",
+          "definition": "FKB-verjson som ligger til grunn for registrering. Mest relevant for data som er fotogrammetrisk registrert.",
+          "asDictionary": "true",
+          "codeList": "https://register.geonorge.no/sosi-kodelister/fkb/generell/5.0/registreringsversjon",
+          "listedValues": []
+        },
+        "standardType": "Registreringsversjon"
+      },
+      {
+        "name": "status",
+        "type": "Status",
+        "cardinality": "0..1",
+        "description": "objektets tilstand Eksempel: Brukes, drift, foreldet, planlagt etc",
+        "valueDomain": {
+          "kind": "codelist",
+          "definition": "objektets tilstand Eksempel: Brukes, drift, foreldet, planlagt etc",
+          "asDictionary": "false",
+          "listedValues": [
+            {
+              "value": "Brukes"
+            },
+            {
+              "value": "Drift"
+            },
+            {
+              "value": "Eksisterende (default)",
+              "description": "Identisk med tidligere SITSTAT = 3"
+            },
+            {
+              "value": "Fjernet"
+            },
+            {
+              "value": "Foreldet",
+              "description": "Identisk med tidligere SITSTAT = 4 historisk"
+            },
+            {
+              "value": "I forfall"
+            },
+            {
+              "value": "Kondemnert"
+            },
+            {
+              "value": "Nedlagt"
+            },
+            {
+              "value": "Ombygd"
+            },
+            {
+              "value": "Planlagt"
+            },
+            {
+              "value": "Planlagt illustrert",
+              "description": "Illustrert fremtidig situasjon (Tidligere SITSTAT = 1)"
+            },
+            {
+              "value": "Planlagt, prosjektert",
+              "description": "Prosjektert fremtidig situasjon (Tidligere SITSTAT = 2)"
+            },
+            {
+              "value": "Tenkt tatt i bruk"
+            },
+            {
+              "value": "Under arbeid"
+            },
+            {
+              "value": "Vedtatt"
+            }
+          ]
+        },
+        "standardType": "Status"
+      }
+    ],
+    "standardType": "SOSI_Objekt"
   }
 ]
