@@ -52,6 +52,25 @@ logo: "https://register.geonorge.no/data/organizations/988983837_NIBIO_liten.jpg
 
 **Nivåbeskrivelse**: Gjelder hele datasettet. Hvis omfang ikke er oppgitt under en overskrift, gjelder teksten for hele datasettet og alle leveranser
 
+### arealer
+
+**Nivå**: dataset
+
+
+## Datainnhold og struktur
+
+
+
+### Datamodell - arealer
+
+
+
+<a href="arealer/arealer_feature_catalogue.png" title="Klikk for stor visning"><img src="arealer/arealer_feature_catalogue.png" alt="Datamodell arealer" style="max-width: 100%; height: auto;" /></a>
+
+
+
+➡️ [Se full datamodell for omfang "arealer" (diagram per pakke og objektkatalog)](arealer/objektkatalog.html)
+
 ## Datakvalitet
 
 **Nivå**: service
@@ -63,6 +82,7 @@ logo: "https://register.geonorge.no/data/organizations/988983837_NIBIO_liten.jpg
 | Tjeneste | Endepunkt | Type | Format | Leveranseenheter |
 | --- | --- | --- | --- | --- |
 | WMS-tjeneste | [Lenke](https://wms.nibio.no/cgi-bin/graa_areal?service=wms&request=GetCapabilities) | OGC:WMS |  |  |
+| GML/XSD-skjema: arealer | [Lenke](https://raw.githubusercontent.com/Arkitektum/produktspesifikasjon_demo/main/produktspesifikasjon/kart-over-gra-arealer-wms-testversjon-1/arealer/schema/xsd/INPUT/arealer.xsd) | Nedlasting | XSD |  |
 
 ## Metadata
 
