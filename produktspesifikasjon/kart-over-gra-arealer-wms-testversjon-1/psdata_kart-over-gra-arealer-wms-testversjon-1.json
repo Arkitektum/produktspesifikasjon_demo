@@ -1,0 +1,114 @@
+{
+  "overview": "Denne produktspesifikasjonen er autogenerert fra metadata i Geonorge og datamodell fra SOSI modellregister og/eller OGC API Features. Noe ekstra informasjon kan ha blitt lagt til gjennom manuell prosess. Produktspesifikasjonen er i henhold til standarden: 'Geografisk informasjon - Dataproduktspesifikasjoner' (ISO19131:2022)",
+  "title": "Kart over grå arealer WMS (Testversjon 1)",
+  "format": "text/html",
+  "date": {
+    "creation": "2025-12-03",
+    "revision": "2025-12-03"
+  },
+  "contact": {
+    "organizationName": "Norsk institutt for bioøkonomi",
+    "logo": "https://register.geonorge.no/data/organizations/988983837_NIBIO_liten.jpg",
+    "electronicMailAddress": "gisdrift@nibio.no",
+    "role": "owner"
+  },
+  "identificationSection": {
+    "title": "Kart over grå arealer WMS (Testversjon 1)",
+    "uniqueId": "bf6d3270-0930-4a23-8809-a883f6442472",
+    "restriction": {
+      "legalConstraints": {
+        "accessConstraints": "Åpne data",
+        "useConstraints": "Lisens",
+        "license": "No conditions apply to access and use",
+        "licenseUrl": "http://inspire.ec.europa.eu/metadata-codelist/ConditionsApplyingToAccessAndUse/noConditionsApply"
+      }
+    },
+    "contact": [
+      {
+        "organizationName": "Norsk institutt for bioøkonomi",
+        "electronicMailAddress": "gisdrift@nibio.no",
+        "role": "owner"
+      },
+      {
+        "organizationName": "Norsk institutt for bioøkonomi",
+        "electronicMailAddress": "gisdrift@nibio.no",
+        "role": "pointOfContact"
+      },
+      {
+        "organizationName": "Norsk institutt for bioøkonomi",
+        "electronicMailAddress": "gisdrift@nibio.no",
+        "role": "publisher"
+      }
+    ],
+    "date": {
+      "creation": "2025-12-03",
+      "publication": "2025-12-03",
+      "revision": "2025-12-03"
+    }
+  },
+  "scopeSection": [
+    {
+      "specificationScope": {
+        "scopeIdentification": "Hele datasettet",
+        "level": "dataset",
+        "levelDescription": "Gjelder hele datasettet. Hvis omfang ikke er oppgitt under en overskrift, gjelder teksten for hele datasettet og alle leveranser"
+      }
+    }
+  ],
+  "dataQualitySection": {
+    "scope": {
+      "level": "service"
+    }
+  },
+  "deliverySection": [
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "WMS-tjeneste",
+          "deliveryService": {
+            "serviceEndpoint": "https://wms.nibio.no/cgi-bin/graa_areal?service=wms&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "WMS-tjeneste",
+              "value": "OGC:WMS"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "metadataSection": {
+    "metadataStandard": "ISO19115",
+    "metadataStandardVersion": "2003",
+    "metadataDate": "2026-10-23",
+    "language": "nor",
+    "contact": {
+      "organizationName": "Norsk institutt for bioøkonomi",
+      "logo": "https://register.geonorge.no/data/organizations/988983837_NIBIO_liten.jpg",
+      "electronicMailAddress": "gisdrift@nibio.no",
+      "role": "pointOfContact"
+    },
+    "metadataIdentifier": {
+      "authority": "Geonorge",
+      "code": "bf6d3270-0930-4a23-8809-a883f6442472",
+      "codeSpace": "https://kartkatalog.geonorge.no/metadata/",
+      "metadataLinkage": "https://kartkatalog.geonorge.no/metadata/bf6d3270-0930-4a23-8809-a883f6442472"
+    }
+  },
+  "chapterAutofill": {
+    "om_spesifikasjonen": 7,
+    "om_produktet": 29,
+    "formaal": 0,
+    "bruksomraade": 0,
+    "omfang": 22,
+    "datainnhold_og_struktur": 0,
+    "referansesystem": 0,
+    "datakvalitet": 1,
+    "datafangst_og_produksjon": 0,
+    "vedlikehold": 0,
+    "presentasjon": 0,
+    "leveranse": 4,
+    "metadata": 15,
+    "tilleggsinformasjon": 0
+  },
+  "specificationContact": "Norsk institutt for bioøkonomi, [gisdrift@nibio.no](mailto:gisdrift@nibio.no)"
+}
