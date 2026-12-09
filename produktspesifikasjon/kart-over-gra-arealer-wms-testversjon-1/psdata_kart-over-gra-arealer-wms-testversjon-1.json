@@ -53,6 +53,12 @@
         "level": "dataset",
         "levelDescription": "Gjelder hele datasettet. Hvis omfang ikke er oppgitt under en overskrift, gjelder teksten for hele datasettet og alle leveranser"
       }
+    },
+    {
+      "specificationScope": {
+        "scopeIdentification": "arealer",
+        "level": "dataset"
+      }
     }
   ],
   "dataQualitySection": {
@@ -73,6 +79,25 @@
             }
           }
         }
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "GML/XSD-skjema: arealer",
+          "deliveryService": {
+            "serviceEndpoint": "https://raw.githubusercontent.com/Arkitektum/produktspesifikasjon_demo/main/produktspesifikasjon/kart-over-gra-arealer-wms-testversjon-1/arealer/schema/xsd/INPUT/arealer.xsd",
+            "serviceProperty": {
+              "type": "Fil",
+              "value": "Nedlasting"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "XSD"
+          }
+        ]
       }
     }
   ],
@@ -99,16 +124,17 @@
     "om_produktet": 29,
     "formaal": 0,
     "bruksomraade": 0,
-    "omfang": 22,
+    "omfang": 24,
     "datainnhold_og_struktur": 0,
     "referansesystem": 0,
     "datakvalitet": 1,
     "datafangst_og_produksjon": 0,
     "vedlikehold": 0,
     "presentasjon": 0,
-    "leveranse": 4,
+    "leveranse": 10,
     "metadata": 15,
-    "tilleggsinformasjon": 0
+    "tilleggsinformasjon": 0,
+    "datamodell": 5
   },
   "specificationContact": "Norsk institutt for bioøkonomi, [gisdrift@nibio.no](mailto:gisdrift@nibio.no)"
 }

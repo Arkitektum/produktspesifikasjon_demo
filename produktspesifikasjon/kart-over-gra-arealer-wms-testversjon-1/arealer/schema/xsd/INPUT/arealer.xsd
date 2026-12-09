@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:arealer="https://skjema.geonorge.no/SOSI/produktspesifikasjon/kart-over-gra-arealer-wms-testversjon-1/arealer/1.0" xmlns:gml="http://www.opengis.net/gml/3.2" elementFormDefault="qualified" targetNamespace="https://skjema.geonorge.no/SOSI/produktspesifikasjon/kart-over-gra-arealer-wms-testversjon-1/arealer/1.0" version="1.0">
+  <import namespace="http://www.opengis.net/gml/3.2" schemaLocation="http://schemas.opengis.net/gml/3.2.1/gml.xsd"/>
+  <!--XML Schema document created by ShapeChange - http://shapechange.net/-->
+  <element name="Areal" substitutionGroup="gml:AbstractFeature" type="arealer:ArealType">
+    <annotation>
+      <documentation>ja</documentation>
+    </annotation>
+  </element>
+  <complexType name="ArealType">
+    <complexContent>
+      <extension base="gml:AbstractFeatureType">
+        <sequence>
+          <element minOccurs="0" name="fint" type="string"/>
+        </sequence>
+      </extension>
+    </complexContent>
+  </complexType>
+  <complexType name="ArealPropertyType">
+    <sequence minOccurs="0">
+      <element ref="arealer:Areal"/>
+    </sequence>
+    <attributeGroup ref="gml:AssociationAttributeGroup"/>
+    <attributeGroup ref="gml:OwnershipAttributeGroup"/>
+  </complexType>
+</schema>
