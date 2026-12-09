@@ -1,0 +1,15 @@
+[
+  {
+    "name": "Areal",
+    "description": "ja",
+    "abstract": false,
+    "attributes": [
+      {
+        "name": "fint",
+        "type": "CharacterString",
+        "cardinality": "0..1",
+        "description": ""
+      }
+    ]
+  }
+]
