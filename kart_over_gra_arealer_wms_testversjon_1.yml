@@ -2,3 +2,8 @@ metadataId: bf6d3270-0930-4a23-8809-a883f6442472
 output_directory: produktspesifikasjon
 product_slug: kart_over_gra_arealer_wms_testversjon_1
 updated: '2026-12-09'
+scopes:
+- name: arealer
+  url: inputs/kart-over-gra-arealer-wms-testversjon-1/arealer.feature_types.json
+  generator: custom
+  description: ''
